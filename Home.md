@@ -1,0 +1,1 @@
+Welcome to the masterarbeit wiki! This is the repo of my master thesis at the chair of Prof. Ruhl for computational Physics at LMU. 
